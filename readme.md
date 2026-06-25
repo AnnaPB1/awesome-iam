@@ -340,6 +340,8 @@ As a concept, access control policies can be designed to follow very different a
 
 - [The never-ending product requirements of user authorization](https://alexolivier.me/posts/the-never-ending-product-requirements-of-user-authorization) - How a simple authorization model based on roles is not enough and gets complicated fast due to product packaging, data locality, enterprise organizations and compliance.
 
+- [The authorization maturity model: A benchmark](https://solutions.cerbos.dev/authorization-maturity-model-a-cisos-benchmark) - A four-stage maturity model for authorization programs, with per-stage regulatory exposure mapping, a self-assessment to benchmark where a program stands, and a 90-day improvement plan.
+
 - [RBAC like it was meant to be](https://tailscale.com/blog/rbac-like-it-was-meant-to-be/) - How we got from DAC (unix permissions, secret URL), to MAC (DRM, MFA, 2FA, SELinux), to RBAC. Details how the latter allows for better modeling of policies, ACLs, users and groups.
 
 - [The Case for Granular Permissions](https://cerbos.dev/blog/the-case-for-granular-permissions) - Discuss the limitations of RBAC and how ABAC (Attribute-Based Access Control) addresses them.
@@ -360,13 +362,13 @@ As a concept, access control policies can be designed to follow very different a
 
 - [Biscuit](https://www.clever-cloud.com/blog/engineering/2021/04/12/introduction-to-biscuit/) - Merges concepts from cookies, JWTs, macaroons and Open Policy Agent. “It provide a logic language based on Datalog to write authorization policies. It can store data, like JWT, or small conditions like Macaroons, but it is also able to represent more complex rules like role-based access control, delegation, hierarchies.”
 
-- [Cerbos](https://github.com/cerbos/cerbos) - 💸 An authorization endpoint to write context-aware access control policies.
-
 - [FerrisKey](https://github.com/ferriskey/ferriskey) - 🆓 Self-hosted, open-source, RBAC system written in Rust.
 
 ### ABAC frameworks
 
 [Attribute-Based Access Control](https://en.wikipedia.org/wiki/Attribute-based_access_control) is an evolution of RBAC, in which roles are replaced by attributes, allowing the implementation of more complex policy-based access control.
+
+- [Cerbos](https://github.com/cerbos/cerbos) - 💸 Open-source runtime authorization layer for implementing RBAC, ABAC, and PBAC, with a managed control plane available. Fine-grained access control for: apps, APIs, workloads, and AI agents. 
 
 - [Keto](https://github.com/ory/keto) - 💸 Policy decision point. It uses a set of access control policies, similar to AWS policies, in order to determine whether a subject is authorized to perform a certain action on a resource.
 
